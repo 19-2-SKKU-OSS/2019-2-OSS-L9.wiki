@@ -56,6 +56,6 @@ If you want to uninstall algorithms, it is as simple as:
 
 이 페이지에서는 이번 프로젝트를 하는 과정에서 어떠한 화제나 토의가 있었는지 정리하였습니다.
 
-## 팀 레포지토리
+## <a href="https://19-2-skku-oss.github.io/2019-2-OSS-L9/">팀 레포지토리</a>
 
 프로젝트의 전반적인 내용과 구체적인 진척 상황, 기여 내용 및 타임라인을 작성하였습니다.
